@@ -1,0 +1,16 @@
+
+#contact{
+  width: 100%px;
+  height: 30px;
+  background-color: transparent;
+  border:none;
+  border-bottom: 1px solid white;
+  outline: none;
+}
+
+@media (min-width: 420px) {
+  #contact {
+    width: 350px !important;
+  }
+}
+
